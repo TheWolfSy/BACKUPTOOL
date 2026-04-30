@@ -1,0 +1,14 @@
+{
+  "source_path": "C:\\Path\\To\\Your\\SourceFolder",
+  "usb_backup_path": "",
+  "schedule_enabled": true,
+  "startup_enabled": false,
+  "monitor_enabled": true,
+  "last_backup": "",
+  "schedule_time": "10:00",
+  "delete_after_copy": false,
+  "cloud_folder_path": "C:\\Path\\To\\Your\\BackupFolder",
+  "backup_folder_name": "BACKUP",
+  "today_count": 0,
+  "last_count_date": ""
+}

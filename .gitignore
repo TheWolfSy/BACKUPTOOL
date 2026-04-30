@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# PyQt
+*.ui
+*.qrc
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Project specific
+settings.json
+Output/
+innosetup.exe
+*.iss.bak
+
+# Executables
+*.exe
+*.msi
+*.dll
+*.pyz
+
+# Logs
+*.log
+warn-*.txt
+
+# Inno Setup
+*.iss.bak
